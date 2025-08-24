@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdu Kamil Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Abdu Kamil</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+   <section id="hero" class="hero">
+
+    <!-- Sliding Slideshow -->
+    <div class="slideshow">
+        <img src="images/img1.png" class="slide">
+        <img src="images/img2.png" class="slide">
+        <img src="images/img3.png" class="slide">
+    </div>
+
+    <!-- Hero Text Centered -->
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Abdu Kamil</span></h1>
+        <p>Academic Professional</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+
+    <!-- Profile Picture Top Right -->
+    <div class="hero-profile">
+        <img src="images/profile.jpg" alt="Abdu Kamil Profile Image">
+    </div>
+
+</section>
+
+
+
+   <!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            I am Abdu Kamil. I graduated from <a href="https://su.edu.et/" target="_blank">Samara University</a> in 2019 with a Bachelor’s degree in Management and immediately joined Samara University as an academic staff and teacher in the Management Department. 
+            After one year of service, I started a second degree, <a href="https://en.wikipedia.org/wiki/Master_of_Business_Administration" target="_blank">Master of Business Administration</a> (MBA) at <a href="https://wu.edu.et/contact/" target="_blank">Wollo University</a> and successfully accomplished it with excellent results. 
+            I also completed Samara University Higher Education Diploma and took several research trainings. I returned to Samara University, where I am teaching various business courses, mentoring and advising students. Currently, I am serving as Head of the Department. 
+            I am committed to my responsibilities and very interested in new innovations. I am digitally literate through several international business courses and focused on achieving organizational goals.
+        </p>
+    </div>
+</section>
+
+
+   <!-- Portfolio Section -->
+<section id="portfolio" class="portfolio">
+    <div class="container">
+        <h2>Portfolio</h2>
+
+        <!-- Portfolio Categories -->
+        <ul class="portfolio-categories">
+            <li><button class="tab-btn" data-target="projects">My Work</button></li>
+            <li><button class="tab-btn" data-target="research">Research Trainings</button></li>
+            <li><button class="tab-btn" data-target="Training I gave">Training I gave</button></li>
+        </ul>
+
+        <!-- Portfolio Content -->
+        <div id="portfolio-content">
+
+            <!-- Work Projects List -->
+            <ul id="projects" class="portfolio-list" style="display:none;">
+                <li>
+                    <button class="item-btn">Lecturing Courses and Advising Students</button>
+                    <p class="item-details">I am currently teaching a wide range of business courses in the Management Department at Samara University, covering subjects such as Management Principles, Organizational Behavior, Strategic Management, Operations Management, Risk Management, and Entrepreneurship. In addition, I provide mentorship and academic guidance to students across different faculties, helping them develop their research skills, critical thinking, and practical business knowledge. My teaching approach emphasizes both theoretical understanding and real-world application to prepare students for professional success..</p>
+                </li>
+                <li>
+                    <button class="item-btn">Leading the Department</button>
+                    <p class="item-details">As the Head of the Management Department at Samara University, I am responsible for leading faculty members, managing academic programs, and ensuring the quality of teaching and research activities. I coordinate departmental initiatives, mentor staff, and create a supportive environment for both faculty and students. My leadership focuses on fostering innovation, promoting collaboration, and achieving the strategic goals of the department and the university..</p>
+                </li>
+            </ul>
+
+            <!-- Research Trainings List -->
+            <ul id="research" class="portfolio-list" style="display:none;">
+                <li>
+                    <button class="item-btn">Advanced Research Methods – Samara University</button>
+                    <p class="item-details">I have undertaken advanced research trainings that provided in-depth knowledge and practical skills in data collection, data analysis, research ethics, and academic writing. These trainings enhanced my ability to design rigorous research studies, apply statistical and qualitative analysis techniques, and ensure ethical standards in all research activities. They have equipped me with the tools to guide students in their research projects and contribute effectively to academic and applied research initiatives.</p>
+                </li>
+                <li>
+                    <button class="item-btn">Soft and Hard skill training – Samara University</button>
+                    <p class="item-details">I have completed a variety of soft and hard skill trainings to enhance my professional competencies. In terms of soft skills, I have focused on leadership and team management, effective communication and public speaking, time management, critical thinking, problem-solving, and developing an entrepreneurial mindset. On the technical side, I have undertaken trainings in business analytics, data interpretation, financial management, operations and supply chain management, as well as computer skills including MS Office, Excel, SPSS, STATA, and R. Additionally, I have improved my digital literacy through various online business tools and platforms, equipping me to effectively integrate modern technology into academic and professional work..</p>
+                </li>
+                <li>
+                    <button class="item-btn">Course Related Trainings – Online International Institutions</button>
+                    <p class="item-details">I have completed numerous course-related trainings from various international institutions, focusing on key areas such as leadership, marketing, finance, operations, and statistical data analysis. These programs have strengthened my practical skills, exposed me to global best practices, and enhanced my ability to apply innovative solutions in teaching, research, and professional activities..</p>
+                </li>
+            </ul>
+
+            <!-- Training I gave List -->
+            <ul id="Traning" class="portfolio-list" style="display:none;">
+                <li>
+                    <button class="item-btn">Project Management – NGOs</button>
+                    <p class="item-details">I have provided project management training to various NGOs, equipping their staff with essential skills in planning, organizing, monitoring, and evaluating projects effectively. The training focused on practical tools and methodologies to enhance project efficiency, ensure timely delivery, and achieve organizational objectives. Through these sessions, I supported capacity building and promoted best practices in project implementation and management.</p>
+                </li>
+                <li>
+              
+                <li>
+                    <button class="item-btn">Entrepreneurship & Innovation – Samara University</button>
+                    <p class="item-details">I have conducted Entrepreneurship training for students at Samara University, guiding them on developing business ideas, creating effective business plans, and fostering an entrepreneurial mindset. The training emphasized practical strategies for innovation, market analysis, and sustainable business development, helping students gain the skills and confidence to launch and manage their own ventures successfully..</p>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Me Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out for collaborations, inquiries, or just to say hello!</p>
+        
+        <div class="contact-content">
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div class="info-box">
+                    <h3>Email</h3>
+                    <p>abkamilyahoo4569@gmail.com</p>
+                </div>
+                <div class="info-box">
+                    <h3>Phone</h3>
+                    <p>+251 92 906 4569</p>
+                </div>
+                <div class="info-box">
+                    <h3>Location</h3>
+                    <p>Samara, Ethiopia</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <form>
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="text" name="subject" placeholder="Subject" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <!-- About Me -->
+        <div class="footer-section about">
+            <h3>About Me</h3>
+            <p>
+                I am Abdu Kamil, Head of the Department of Management at Samara University. Passionate about research, teaching, and innovation. Digitally literate with multiple international business courses.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-section contact-info">
+            <h3>Contact</h3>
+            <p>Email: <a href="mailto:abkamilyahoo4569@gmail.com">abkamilyahoo4569@gmail.com</a></p>
+            <p>Phone: <a href="tel:+251929064569">+251 92 906 4569</a></p>
+            <p>Location: Samara, Ethiopia</p>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-section social">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Abdu Kamil. All Rights Reserved.</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
